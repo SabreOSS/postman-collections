@@ -10,7 +10,7 @@
 			"name": "Shop, Price, Book Segment & Fulfill",
 			"item": [
 				{
-					"name": "1. Authentication",
+					"name": "Authentication",
 					"item": [
 						{
 							"name": "CreateSession",
@@ -37,7 +37,7 @@
 								],
 								"body": {
 									"mode": "raw",
-									"raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:sec=\"http://schemas.xmlsoap.org/ws/2002/12/secext\" xmlns:mes=\"http://www.ebxml.org/namespaces/messageHeader\" xmlns:ns=\"http://www.opentravel.org/OTA/2002/11\">\r\n   <soapenv:Header>\r\n      <sec:Security>\r\n         <!--Optional:-->\r\n         <sec:UsernameToken>\r\n            <!--Optional:-->\r\n            <sec:Username>{{username}}</sec:Username>\r\n            <!--Optional:-->\r\n            <sec:Password>{{password}}</sec:Password>\r\n            <!--0 to 2 repetitions:-->\r\n            <sec:NewPassword>?</sec:NewPassword>\r\n            <!--Optional:-->\r\n            <Organization>{{pcc}}</Organization>\r\n            <!--Optional:-->\r\n            <Domain>DEFAULT</Domain>\r\n         </sec:UsernameToken>\r\n      </sec:Security>\r\n      <mes:MessageHeader mes:id=\"?\" mes:version=\"1.0\">\r\n         <mes:From>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">999999</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:From>\r\n         <mes:To>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">123123</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:To>\r\n         <mes:CPAId>{{pcc}}</mes:CPAId>\r\n         <mes:ConversationId>Test</mes:ConversationId>\r\n         <mes:Service mes:type=\"?\">SessionCreateRQ</mes:Service>\r\n         <mes:Action>SessionCreateRQ</mes:Action>\r\n         <mes:MessageData>\r\n            <mes:MessageId>1000</mes:MessageId>\r\n            <mes:Timestamp>2019-09-2T00:00:00Z</mes:Timestamp>\r\n            <!--Optional:-->\r\n            <mes:RefToMessageId>?</mes:RefToMessageId>\r\n            <!--Optional:-->\r\n            <mes:TimeToLive>?</mes:TimeToLive>\r\n            \r\n         </mes:MessageData>\r\n         <!--Optional:-->\r\n         <mes:DuplicateElimination>?</mes:DuplicateElimination>\r\n         <!--Zero or more repetitions:-->\r\n         <mes:Description xml:lang=\"?\">?</mes:Description>\r\n         <!--You may enter ANY elements at this point-->\r\n      </mes:MessageHeader>\r\n   </soapenv:Header>\r\n   <soapenv:Body>\r\n      <ns:SessionCreateRQ returnContextID=\"true\">\r\n         <ns:POS>\r\n            <ns:Source PseudoCityCode=\"{{pcc}}\"/>\r\n         </ns:POS>\r\n      </ns:SessionCreateRQ>\r\n   </soapenv:Body>\r\n</soapenv:Envelope>",
+									"raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:sec=\"http://schemas.xmlsoap.org/ws/2002/12/secext\" xmlns:mes=\"http://www.ebxml.org/namespaces/messageHeader\" xmlns:ns=\"http://www.opentravel.org/OTA/2002/11\">\r\n   <soapenv:Header>\r\n      <sec:Security>\r\n         <!--Optional:-->\r\n         <sec:UsernameToken>\r\n            <!--Optional:-->\r\n            <sec:Username>{{username}}</sec:Username>\r\n            <!--Optional:-->\r\n            <sec:Password>{{password}}</sec:Password>\r\n            <!--0 to 2 repetitions:-->\r\n            <sec:NewPassword>?</sec:NewPassword>\r\n            <!--Optional:-->\r\n            <Organization>{{pcc}}</Organization>\r\n            <!--Optional:-->\r\n            <Domain>DEFAULT</Domain>\r\n         </sec:UsernameToken>\r\n      </sec:Security>\r\n      <mes:MessageHeader mes:id=\"?\" mes:version=\"1.0\">\r\n         <mes:From>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">{{PartyId}}</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:From>\r\n         <mes:To>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">{{PartyId}}</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:To>\r\n         <mes:CPAId>{{pcc}}</mes:CPAId>\r\n         <mes:ConversationId>Test</mes:ConversationId>\r\n         <mes:Service mes:type=\"?\">SessionCreateRQ</mes:Service>\r\n         <mes:Action>SessionCreateRQ</mes:Action>\r\n         <mes:MessageData>\r\n            <mes:MessageId>1000</mes:MessageId>\r\n            <mes:Timestamp>{{travel_date}}</mes:Timestamp>\r\n            <!--Optional:-->\r\n            <mes:RefToMessageId>?</mes:RefToMessageId>\r\n            <!--Optional:-->\r\n            <mes:TimeToLive>?</mes:TimeToLive>\r\n            \r\n         </mes:MessageData>\r\n         <!--Optional:-->\r\n         <mes:DuplicateElimination>?</mes:DuplicateElimination>\r\n         <!--Zero or more repetitions:-->\r\n         <mes:Description xml:lang=\"?\">?</mes:Description>\r\n         <!--You may enter ANY elements at this point-->\r\n      </mes:MessageHeader>\r\n   </soapenv:Header>\r\n   <soapenv:Body>\r\n      <ns:SessionCreateRQ returnContextID=\"true\">\r\n         <ns:POS>\r\n            <ns:Source PseudoCityCode=\"{{pcc}}\"/>\r\n         </ns:POS>\r\n      </ns:SessionCreateRQ>\r\n   </soapenv:Body>\r\n</soapenv:Envelope>",
 									"options": {
 										"raw": {
 											"language": "xml"
@@ -144,7 +144,7 @@
 					]
 				},
 				{
-					"name": "2. Shopping",
+					"name": "Shopping",
 					"item": [
 						{
 							"name": "BargainFinderMax",
@@ -642,7 +642,7 @@
 								],
 								"body": {
 									"mode": "raw",
-									"raw": "{\n    \"journeys\": [\n        {\n            \"departureLocation\": {\n                \"airportCode\": \"MAN\"\n            },\n            \"arrivalLocation\": {\n                \"airportCode\": \"KRK\"\n            },\n            \"departureDate\": \"{{defaultDepartureDate}}\"\n        }\n    ],\n    \"travelers\": [\n        {\n            \"passengerTypeCode\": \"ADT\"\n        },\n        {\n            \"passengerTypeCode\": \"C05\"\n        }\n    ],\n    \"route\": {\n        \"maximumNumberOfStops\": 1\n    },\n    \"sources\": {\n        \"providers\": [\n            \"Sabre\"\n        ],\n        \"distributionModels\": [\n            \"API\"\n        ]\n    },\n    \"processingOptions\": {\n        \"pseudoCityCode\": \"{{pcc}}\",\n        \"limitNumberOfOffers\": 50\n    }\n}"
+									"raw": "{\n    \"journeys\": [\n        {\n            \"departureLocation\": {\n                \"airportCode\": \"MAN\"\n            },\n            \"arrivalLocation\": {\n                \"airportCode\": \"KRK\"\n            },\n            \"departureDate\": \"{{defaultDepartureDate}}\"\n        }\n    ],\n    \"travelers\": [\n        {\n            \"passengerTypeCode\": \"ADT\"\n        }\n    ],\n    \"route\": {\n        \"maximumNumberOfStops\": 1\n    },\n    \"sources\": {\n        \"providers\": [\n            \"Sabre\"\n        ],\n        \"distributionModels\": [\n            \"API\"\n        ]\n    },\n    \"processingOptions\": {\n        \"pseudoCityCode\": \"{{pcc}}\",\n        \"limitNumberOfOffers\": 50\n    }\n}"
 								},
 								"url": {
 									"raw": "{{rest_endpoint}}/v1/offers/flightShop",
@@ -661,7 +661,7 @@
 					]
 				},
 				{
-					"name": "3. Create Booking",
+					"name": "Create Booking",
 					"item": [
 						{
 							"name": "SOAP",
@@ -679,7 +679,7 @@
 										],
 										"body": {
 											"mode": "raw",
-											"raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:sec=\"http://schemas.xmlsoap.org/ws/2002/12/secext\" xmlns:mes=\"http://www.ebxml.org/namespaces/messageHeader\" xmlns:v03=\"http://services.sabre.com/merch/ancillary/offer/v03\" xmlns:v031=\"http://services.sabre.com/merch/request/v03\" xmlns:v032=\"http://services.sabre.com/merch/ancillary/v03\" xmlns:v033=\"http://services.sabre.com/merch/passenger/v03\" xmlns:v034=\"http://services.sabre.com/merch/common/v03\" xmlns:v035=\"http://services.sabre.com/merch/itinerary/v03\" xmlns:v036=\"http://services.sabre.com/merch/ticket/v03\" xmlns:v037=\"http://services.sabre.com/merch/flight/v03\">\r\n   <soapenv:Header>\r\n      <sec:Security>\r\n         <!--Optional:-->\r\n         <sec:UsernameToken>\r\n            <!--Optional:-->\r\n            <sec:Username>?</sec:Username>\r\n            <!--Optional:-->\r\n            <sec:Password>?</sec:Password>\r\n            <!--0 to 2 repetitions:-->\r\n            <sec:NewPassword>?</sec:NewPassword>\r\n            <!--Optional:-->\r\n            <Organization>?</Organization>\r\n            <!--Optional:-->\r\n            <Domain>?</Domain>\r\n         </sec:UsernameToken>\r\n         <!--Optional:-->\r\n         <sec:SabreAth>?</sec:SabreAth>\r\n         <!--Optional:-->\r\n         <sec:BinarySecurityToken>{{token}}</sec:BinarySecurityToken>\r\n      </sec:Security>\r\n      <mes:MessageHeader mes:id=\"?\" mes:version=\"3.10.0\">\r\n         <mes:From>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">99999</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:From>\r\n         <mes:To>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">1231231</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:To>\r\n         <mes:CPAId>5MWA</mes:CPAId>\r\n         <mes:ConversationId>TEST</mes:ConversationId>\r\n         <mes:Service mes:type=\"?\">CreatePassengerNameRecordService</mes:Service>\r\n         <mes:Action>CreatePassengerNameRecordRQ</mes:Action>\r\n         <mes:MessageData>\r\n            <mes:MessageId>1000</mes:MessageId>\r\n            <mes:Timestamp>2019-09-20T12:00:00</mes:Timestamp>\r\n         </mes:MessageData>\r\n         \r\n      </mes:MessageHeader>\r\n      <!-- <sws:Diagnostics xmlns:sws=\"http://webservices.sabre.com\"/> -->\r\n   </soapenv:Header>\r\n   <soapenv:Body>\r\n   <CreatePassengerNameRecordRQ \r\n  xmlns=\"http://services.sabre.com/sp/reservation/v2_5\" version=\"2.5.0\" targetCity=\"{{pcc}}\" haltOnAirPriceError=\"true\">\r\n  <TravelItineraryAddInfo>\r\n    <AgencyInfo>      \r\n      <Ticketing TicketType=\"7TAW\"/>\r\n    </AgencyInfo>\r\n    <CustomerInfo>\r\n      <ContactNumbers>\r\n        <ContactNumber Phone=\"7818568002\" PhoneUseType=\"A\"/>\r\n      </ContactNumbers>\r\n      <CreditCardData>\r\n        <BillingInformation cardHolderName=\"JASON BOURNE\" streetAddress=\"123 Test Avenue\" city=\"NEW YORK\" stateOrProvince=\"NY\">\r\n          <PostalCode>02062</PostalCode>\r\n        </BillingInformation>\r\n      </CreditCardData>\r\n      <CustomerIdentifier>1412345678</CustomerIdentifier>\r\n      <Email Address=\"Jason.Bourne@sabre.com\" NameNumber=\"1.1\" Type=\"TO\"/>\r\n      <PersonName NameNumber=\"1.1\" PassengerType=\"ADT\">\r\n        <GivenName>Jason</GivenName>\r\n        <Surname>Bourne</Surname>\r\n      </PersonName>\r\n    </CustomerInfo>\r\n  </TravelItineraryAddInfo>\r\n  <AirBook>\r\n    <HaltOnStatus Code=\"NONE\"/>\r\n    <OriginDestinationInformation>\r\n      <FlightSegment FlightNumber=\"2141\" ArrivalDateTime=\"2026-12-16T20:25:00\" DepartureDateTime=\"2026-12-16T16:50:00\" Status=\"NN\" NumberInParty=\"1\" ResBookDesigCode=\"Y\" InstantPurchase=\"true\">\r\n        <DestinationLocation LocationCode=\"KRK\"/>\r\n        <MarketingAirline Code=\"FR\" FlightNumber=\"2141\"/>\r\n        <MarriageGrp>O</MarriageGrp>\r\n        <OperatingAirline Code=\"FR\"/>\r\n        <OriginLocation LocationCode=\"MAN\"/>\r\n      </FlightSegment>\r\n    </OriginDestinationInformation>\r\n  </AirBook>\r\n  <AirPrice>\r\n    <PriceRequestInformation Retain=\"true\">\r\n      <OptionalQualifiers>\r\n        <FlightQualifiers>\r\n          <VendorPrefs>\r\n            <Airline Code=\"FR\"/>\r\n          </VendorPrefs>\r\n        </FlightQualifiers>\r\n        <PricingQualifiers >\r\n          <PassengerType Code=\"ADT\" Quantity=\"1\"/>\r\n        </PricingQualifiers>\r\n      </OptionalQualifiers>\r\n    </PriceRequestInformation>\r\n  </AirPrice>\r\n  <SpecialReqDetails>\r\n    <AddRemark>\r\n      <RemarkInfo>\r\n        <FOP_Remark>\r\n          <CC_Info>\r\n            <PaymentCard Code=\"VI\" ExpireDate=\"2030-02\" Number=\"4XXXXXXXXXXX1111\" SuppressApprovalCode=\"true\" GenerateApprovalAtTicketing=\"true\"/>\r\n          </CC_Info>\r\n        </FOP_Remark>\r\n      </RemarkInfo>\r\n    </AddRemark>\r\n    <SpecialService>\r\n      <SpecialServiceInfo>\r\n        <AdvancePassenger SegmentNumber=\"A\">\r\n          <Document ExpirationDate=\"2030-11-20\" Number=\"1234567890\" Type=\"P\">\r\n            <IssueCountry>US</IssueCountry>\r\n            <NationalityCountry>US</NationalityCountry>\r\n          </Document>\r\n          <PersonName DateOfBirth=\"1987-01-01\" Gender=\"M\" NameNumber=\"1.1\">\r\n            <GivenName>Jason</GivenName>\r\n            <Surname>Bourne</Surname>\r\n          </PersonName>\r\n          <VendorPrefs>\r\n            <Airline Hosted=\"false\"/>\r\n          </VendorPrefs>\r\n        </AdvancePassenger>\r\n      </SpecialServiceInfo>\r\n    </SpecialService>\r\n  </SpecialReqDetails>\r\n  <PostProcessing>\r\n    <EndTransaction>\r\n      <Source ReceivedFrom=\"RYANAIR TEST\"/>\r\n    </EndTransaction>\r\n    <RedisplayReservation waitInterval=\"1000\" returnExtendedPriceQuote=\"true\"/>\r\n  </PostProcessing>\r\n</CreatePassengerNameRecordRQ>\r\n\r\n   </soapenv:Body>\r\n   </soapenv:Envelope>\r\n"
+											"raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:sec=\"http://schemas.xmlsoap.org/ws/2002/12/secext\" xmlns:mes=\"http://www.ebxml.org/namespaces/messageHeader\" xmlns:v03=\"http://services.sabre.com/merch/ancillary/offer/v03\" xmlns:v031=\"http://services.sabre.com/merch/request/v03\" xmlns:v032=\"http://services.sabre.com/merch/ancillary/v03\" xmlns:v033=\"http://services.sabre.com/merch/passenger/v03\" xmlns:v034=\"http://services.sabre.com/merch/common/v03\" xmlns:v035=\"http://services.sabre.com/merch/itinerary/v03\" xmlns:v036=\"http://services.sabre.com/merch/ticket/v03\" xmlns:v037=\"http://services.sabre.com/merch/flight/v03\">\r\n   <soapenv:Header>\r\n      <sec:Security>\r\n         <!--Optional:-->\r\n         <sec:UsernameToken>\r\n            <!--Optional:-->\r\n            <sec:Username>?</sec:Username>\r\n            <!--Optional:-->\r\n            <sec:Password>?</sec:Password>\r\n            <!--0 to 2 repetitions:-->\r\n            <sec:NewPassword>?</sec:NewPassword>\r\n            <!--Optional:-->\r\n            <Organization>?</Organization>\r\n            <!--Optional:-->\r\n            <Domain>?</Domain>\r\n         </sec:UsernameToken>\r\n         <!--Optional:-->\r\n         <sec:SabreAth>?</sec:SabreAth>\r\n         <!--Optional:-->\r\n         <sec:BinarySecurityToken>{{token}}</sec:BinarySecurityToken>\r\n      </sec:Security>\r\n      <mes:MessageHeader mes:id=\"?\" mes:version=\"3.10.0\">\r\n         <mes:From>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">99999</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:From>\r\n         <mes:To>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">1231231</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:To>\r\n         <mes:CPAId>5MWA</mes:CPAId>\r\n         <mes:ConversationId>TEST</mes:ConversationId>\r\n         <mes:Service mes:type=\"?\">CreatePassengerNameRecordService</mes:Service>\r\n         <mes:Action>CreatePassengerNameRecordRQ</mes:Action>\r\n         <mes:MessageData>\r\n            <mes:MessageId>1000</mes:MessageId>\r\n            <mes:Timestamp>2019-09-20T12:00:00</mes:Timestamp>\r\n         </mes:MessageData>\r\n         \r\n      </mes:MessageHeader>\r\n      <!-- <sws:Diagnostics xmlns:sws=\"http://webservices.sabre.com\"/> -->\r\n   </soapenv:Header>\r\n   <soapenv:Body>\r\n   <CreatePassengerNameRecordRQ \r\n  xmlns=\"http://services.sabre.com/sp/reservation/v2_5\" version=\"2.5.0\" targetCity=\"{{pcc}}\" haltOnAirPriceError=\"true\">\r\n  <TravelItineraryAddInfo>\r\n    <AgencyInfo>      \r\n      <Ticketing TicketType=\"7TAW\"/>\r\n    </AgencyInfo>\r\n    <CustomerInfo>\r\n      <ContactNumbers>\r\n        <ContactNumber Phone=\"7818568002\" PhoneUseType=\"A\"/>\r\n      </ContactNumbers>\r\n      <CreditCardData>\r\n        <BillingInformation cardHolderName=\"JASON BOURNE\" streetAddress=\"123 Test Avenue\" city=\"NEW YORK\" stateOrProvince=\"NY\">\r\n          <PostalCode>02062</PostalCode>\r\n        </BillingInformation>\r\n      </CreditCardData>\r\n      <CustomerIdentifier>1412345678</CustomerIdentifier>\r\n      <Email Address=\"Jason.Bourne@sabre.com\" NameNumber=\"1.1\" Type=\"TO\"/>\r\n      <PersonName NameNumber=\"1.1\" PassengerType=\"ADT\">\r\n        <GivenName>Jason</GivenName>\r\n        <Surname>Bourne</Surname>\r\n      </PersonName>\r\n    </CustomerInfo>\r\n  </TravelItineraryAddInfo>\r\n  <AirBook>\r\n    <HaltOnStatus Code=\"NONE\"/>\r\n    <OriginDestinationInformation>\r\n      <FlightSegment FlightNumber=\"2148\" ArrivalDateTime=\"2026-12-22T09:50:00\" DepartureDateTime=\"2026-12-22T06:15:00\" Status=\"NN\" NumberInParty=\"1\" ResBookDesigCode=\"Y\" InstantPurchase=\"true\">\r\n        <DestinationLocation LocationCode=\"KRK\"/>\r\n        <MarketingAirline Code=\"FR\" FlightNumber=\"2148\"/>\r\n        <MarriageGrp>O</MarriageGrp>\r\n        <OperatingAirline Code=\"FR\"/>\r\n        <OriginLocation LocationCode=\"MAN\"/>\r\n      </FlightSegment>\r\n    </OriginDestinationInformation>\r\n  </AirBook>\r\n  <AirPrice>\r\n    <PriceRequestInformation Retain=\"true\">\r\n      <OptionalQualifiers>\r\n        <FlightQualifiers>\r\n          <VendorPrefs>\r\n            <Airline Code=\"FR\"/>\r\n          </VendorPrefs>\r\n        </FlightQualifiers>\r\n        <PricingQualifiers >\r\n          <PassengerType Code=\"ADT\" Quantity=\"1\"/>\r\n        </PricingQualifiers>\r\n      </OptionalQualifiers>\r\n    </PriceRequestInformation>\r\n  </AirPrice>\r\n  <SpecialReqDetails>\r\n    <AddRemark>\r\n      <RemarkInfo>\r\n        <FOP_Remark>\r\n          <CC_Info>\r\n            <PaymentCard Code=\"VI\" ExpireDate=\"2030-02\" Number=\"4XXXXXXXXXXX1111\" SuppressApprovalCode=\"true\" GenerateApprovalAtTicketing=\"true\"/>\r\n          </CC_Info>\r\n        </FOP_Remark>\r\n      </RemarkInfo>\r\n    </AddRemark>\r\n    <SpecialService>\r\n      <SpecialServiceInfo>\r\n        <AdvancePassenger SegmentNumber=\"A\">\r\n          <Document ExpirationDate=\"2030-11-20\" Number=\"1234567890\" Type=\"P\">\r\n            <IssueCountry>US</IssueCountry>\r\n            <NationalityCountry>US</NationalityCountry>\r\n          </Document>\r\n          <PersonName DateOfBirth=\"1987-01-01\" Gender=\"M\" NameNumber=\"1.1\">\r\n            <GivenName>Jason</GivenName>\r\n            <Surname>Bourne</Surname>\r\n          </PersonName>\r\n          <VendorPrefs>\r\n            <Airline Hosted=\"false\"/>\r\n          </VendorPrefs>\r\n        </AdvancePassenger>\r\n      </SpecialServiceInfo>\r\n    </SpecialService>\r\n  </SpecialReqDetails>\r\n  <PostProcessing>\r\n    <EndTransaction>\r\n      <Source ReceivedFrom=\"RYANAIR TEST\"/>\r\n    </EndTransaction>\r\n    <RedisplayReservation waitInterval=\"1000\" returnExtendedPriceQuote=\"true\"/>\r\n  </PostProcessing>\r\n</CreatePassengerNameRecordRQ>\r\n\r\n   </soapenv:Body>\r\n   </soapenv:Envelope>\r\n"
 										},
 										"url": {
 											"raw": "{{endpoint}}",
@@ -741,7 +741,7 @@
 					]
 				},
 				{
-					"name": "4. UpdateReservation - Hold booking",
+					"name": "UpdateReservation - Hold booking",
 					"item": [
 						{
 							"name": "UpdateReservation_HoldBooking",
@@ -770,7 +770,7 @@
 					]
 				},
 				{
-					"name": "5. Ticketing",
+					"name": "Ticketing",
 					"item": [
 						{
 							"name": "SOAP",
@@ -848,7 +848,7 @@
 			"name": "Shop, Price, Book (EAB) Segment & Fulfill",
 			"item": [
 				{
-					"name": "1. Authentication",
+					"name": "Authentication",
 					"item": [
 						{
 							"name": "CreateSession",
@@ -981,7 +981,7 @@
 					]
 				},
 				{
-					"name": "2. Shopping",
+					"name": "Shopping",
 					"item": [
 						{
 							"name": "BargainFinderMax",
@@ -1020,7 +1020,47 @@
 					]
 				},
 				{
-					"name": "3. Create Booking",
+					"name": "Revalidate (Optional)",
+					"item": [
+						{
+							"name": "RevalidateItin v5",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Basic {{secret}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+									"host": [
+										"{{rest_endpoint}}"
+									],
+									"path": [
+										"v5",
+										"shop",
+										"flights",
+										"revalidate"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Create Booking",
 					"item": [
 						{
 							"name": "EnhancedAirBook v3.10",
@@ -1073,7 +1113,7 @@
 					]
 				},
 				{
-					"name": "4. UpdateReservation - Hold booking",
+					"name": "UpdateReservation - Hold booking",
 					"item": [
 						{
 							"name": "UpdateReservation_HoldBooking",
@@ -1102,7 +1142,7 @@
 					]
 				},
 				{
-					"name": "5. Ticketing",
+					"name": "Ticketing",
 					"item": [
 						{
 							"name": "EnhancedAirTicket",
@@ -1136,7 +1176,7 @@
 			"name": "Shop, Add Seat (ESM/GetSeats), Book & Fulfill",
 			"item": [
 				{
-					"name": "1. Authentication",
+					"name": "Authentication",
 					"item": [
 						{
 							"name": "SessionCreateRQ (Stateful ATH) create session",
@@ -1288,7 +1328,7 @@
 					]
 				},
 				{
-					"name": "2. Shopping",
+					"name": "Shopping",
 					"item": [
 						{
 							"name": "BargainFinderMax",
@@ -1327,7 +1367,47 @@
 					]
 				},
 				{
-					"name": "3. Seat Map",
+					"name": "Revalidate (Optional)",
+					"item": [
+						{
+							"name": "RevalidateItin v5",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Basic {{secret}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+									"host": [
+										"{{rest_endpoint}}"
+									],
+									"path": [
+										"v5",
+										"shop",
+										"flights",
+										"revalidate"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Seat Map",
 					"item": [
 						{
 							"name": "SOAP",
@@ -1498,7 +1578,7 @@
 					]
 				},
 				{
-					"name": "4. Create Booking With Seat without Pricing",
+					"name": "Create Booking With Seat without Pricing",
 					"item": [
 						{
 							"name": "CreatePassengerNameRecord_WithSeat",
@@ -1527,7 +1607,7 @@
 					]
 				},
 				{
-					"name": "5. Price the booking",
+					"name": "Price the booking",
 					"item": [
 						{
 							"name": "UpdatePassengerNameRecord_Reprice_Ancillary",
@@ -1561,7 +1641,7 @@
 					]
 				},
 				{
-					"name": "6. UpdateReservation - Hold booking",
+					"name": "UpdateReservation - Hold booking",
 					"item": [
 						{
 							"name": "UpdateReservation_HoldBooking",
@@ -1590,7 +1670,7 @@
 					]
 				},
 				{
-					"name": "7. Ticketing",
+					"name": "Ticketing",
 					"item": [
 						{
 							"name": "1. EnhancedAirTicket",
@@ -1624,7 +1704,7 @@
 			"name": "Multi pax - Shop, Price, Book Segment & Fulfill",
 			"item": [
 				{
-					"name": "1. Authentication",
+					"name": "Authentication",
 					"item": [
 						{
 							"name": "CreateSession",
@@ -1757,7 +1837,7 @@
 					]
 				},
 				{
-					"name": "2. Shopping",
+					"name": "Shopping",
 					"item": [
 						{
 							"name": "BargainFinderMax",
@@ -1796,7 +1876,47 @@
 					]
 				},
 				{
-					"name": "3. Create Booking",
+					"name": "Revalidate (Optional)",
+					"item": [
+						{
+							"name": "RevalidateItin v5",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Basic {{secret}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        },\r\n                        {\r\n                            \"Code\": \"CNN\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+									"host": [
+										"{{rest_endpoint}}"
+									],
+									"path": [
+										"v5",
+										"shop",
+										"flights",
+										"revalidate"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Create Booking",
 					"item": [
 						{
 							"name": "CreatePassengerNameRecord",
@@ -1825,7 +1945,36 @@
 					]
 				},
 				{
-					"name": "4. Ticketing",
+					"name": "UpdateReservation - Hold booking",
+					"item": [
+						{
+							"name": "UpdateReservation_HoldBooking",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "text/xml",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:sec=\"http://schemas.xmlsoap.org/ws/2002/12/secext\" xmlns:mes=\"http://www.ebxml.org/namespaces/messageHeader\" xmlns:v03=\"http://services.sabre.com/merch/ancillary/offer/v03\" xmlns:v031=\"http://services.sabre.com/merch/request/v03\" xmlns:v032=\"http://services.sabre.com/merch/ancillary/v03\" xmlns:v033=\"http://services.sabre.com/merch/passenger/v03\" xmlns:v034=\"http://services.sabre.com/merch/common/v03\" xmlns:v035=\"http://services.sabre.com/merch/itinerary/v03\" xmlns:v036=\"http://services.sabre.com/merch/ticket/v03\" xmlns:v037=\"http://services.sabre.com/merch/flight/v03\">\r\n   <soapenv:Header>\r\n      <sec:Security>\r\n         <!--Optional:-->\r\n         <sec:UsernameToken>\r\n            <!--Optional:-->\r\n            <sec:Username>?</sec:Username>\r\n            <!--Optional:-->\r\n            <sec:Password>?</sec:Password>\r\n            <!--0 to 2 repetitions:-->\r\n            <sec:NewPassword>?</sec:NewPassword>\r\n            <!--Optional:-->\r\n            <Organization>?</Organization>\r\n            <!--Optional:-->\r\n            <Domain>?</Domain>\r\n         </sec:UsernameToken>\r\n         <!--Optional:-->\r\n         <sec:SabreAth>?</sec:SabreAth>\r\n         <!--Optional:-->\r\n         <sec:BinarySecurityToken>{{token}}</sec:BinarySecurityToken>\r\n      </sec:Security>\r\n      <mes:MessageHeader mes:id=\"?\" mes:version=\"3.10.0\">\r\n         <mes:From>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">99999</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:From>\r\n         <mes:To>\r\n            <!--1 or more repetitions:-->\r\n            <mes:PartyId mes:type=\"?\">1231231</mes:PartyId>\r\n            <!--Optional:-->\r\n            <mes:Role>?</mes:Role>\r\n         </mes:To>\r\n         <mes:CPAId>61N1</mes:CPAId>\r\n         <mes:ConversationId>TEST</mes:ConversationId>\r\n         <mes:Service mes:type=\"?\">UpdateReservationService</mes:Service>\r\n         <mes:Action>UpdateReservationRQ</mes:Action>\r\n         <mes:MessageData>\r\n            <mes:MessageId>1000</mes:MessageId>\r\n            <mes:Timestamp>2019-09-20T12:00:00</mes:Timestamp>\r\n         </mes:MessageData>\r\n         \r\n      </mes:MessageHeader>\r\n   </soapenv:Header>\r\n   <soapenv:Body>\r\n    <ns3:UpdateReservationRQ xmlns:ns3=\"http://webservices.sabre.com/pnrbuilder/v1_19\" Version=\"1.19.22\">\r\n            <ns3:RequestType>Stateless</ns3:RequestType>\r\n            <ns3:ReturnOptions IncludeUpdateDetails=\"true\" RetrievePNR=\"false\" IncludePaymentCardToken=\"true\">\r\n                <ns3:ViewName>Simple</ns3:ViewName>\r\n                <ns3:ResponseFormat>STL</ns3:ResponseFormat>\r\n            </ns3:ReturnOptions>\r\n            <ns3:ReservationUpdateList>\r\n                <ns3:Locator>{{pnr}}</ns3:Locator>\r\n                <ns3:ReservationUpdateItem UpdateId=\"1\">\r\n                    <ns3:BookAndHold>\r\n                        <ns3:AirlineCode>FR</ns3:AirlineCode>\r\n                    </ns3:BookAndHold>\r\n                </ns3:ReservationUpdateItem>\r\n                <ns3:ReceivedFrom>\r\n                    <ns3:Name>RYANAIR TEST</ns3:Name>\r\n                </ns3:ReceivedFrom>\r\n            </ns3:ReservationUpdateList>\r\n            <ns3:ClientContext>\r\n                <ns3:Name>HOLDBOOKING</ns3:Name>\r\n            </ns3:ClientContext>\r\n        </ns3:UpdateReservationRQ>\r\n   </soapenv:Body>\r\n</soapenv:Envelope>"
+								},
+								"url": {
+									"raw": "{{endpoint}}",
+									"host": [
+										"{{endpoint}}"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Ticketing",
 					"item": [
 						{
 							"name": "EnhancedAirTicket",
@@ -2023,6 +2172,46 @@
 										"v5",
 										"offers",
 										"shop"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Revalidate (Optional)",
+					"item": [
+						{
+							"name": "RevalidateItin v5",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Basic {{secret}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+									"host": [
+										"{{rest_endpoint}}"
+									],
+									"path": [
+										"v5",
+										"shop",
+										"flights",
+										"revalidate"
 									]
 								}
 							},
@@ -2387,6 +2576,46 @@
 					]
 				},
 				{
+					"name": "Revalidate (Optional)",
+					"item": [
+						{
+							"name": "RevalidateItin v5",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Basic {{secret}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+									"host": [
+										"{{rest_endpoint}}"
+									],
+									"path": [
+										"v5",
+										"shop",
+										"flights",
+										"revalidate"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
 					"name": "3. Get Seats",
 					"item": [
 						{
@@ -2679,7 +2908,7 @@
 					]
 				},
 				{
-					"name": "8. UpdateReservation - Hold booking",
+					"name": "9. UpdateReservation - Hold booking",
 					"item": [
 						{
 							"name": "UpdateReservation_HoldBooking",
@@ -2708,7 +2937,7 @@
 					]
 				},
 				{
-					"name": "9. Ticketing",
+					"name": "10. Ticketing",
 					"item": [
 						{
 							"name": "EnhancedAirTicket",
@@ -2914,6 +3143,46 @@
 					]
 				},
 				{
+					"name": "Revalidate (Optional)",
+					"item": [
+						{
+							"name": "RevalidateItin v5",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Basic {{secret}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        },\r\n                        {\r\n                            \"Code\": \"CNN\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+									"host": [
+										"{{rest_endpoint}}"
+									],
+									"path": [
+										"v5",
+										"shop",
+										"flights",
+										"revalidate"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
 					"name": "3. Create Booking without pricing",
 					"item": [
 						{
@@ -3059,7 +3328,7 @@
 					]
 				},
 				{
-					"name": "7. Add Ancillary to PQ",
+					"name": "7. Price the booking",
 					"item": [
 						{
 							"name": "UpdatePassengerNameRecord_Reprice_Ancillary",
@@ -3122,7 +3391,7 @@
 					]
 				},
 				{
-					"name": "Ticketing",
+					"name": "9. Ticketing",
 					"item": [
 						{
 							"name": "EnhancedAirTicket",
@@ -3762,6 +4031,98 @@
 												"v1",
 												"offers",
 												"flightShop"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Revalidate/Check (Optional)",
+							"item": [
+								{
+									"name": "RevalidateItin v5",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Authorization",
+												"value": "Basic {{secret}}",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+											"host": [
+												"{{rest_endpoint}}"
+											],
+											"path": [
+												"v5",
+												"shop",
+												"flights",
+												"revalidate"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "FlightCheck API",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											},
+											{
+												"key": "Authorization",
+												"value": "T1RLAQIDfP2XjEvFCae3AWqfeyjMgiJ3FfEHb2MTUiPV4rwTOBDfe73G4y8tZ49etST/19k8AADgEjidUL8OmE4UU9EXBTdUBkoLolZUla3Ou7CoSThMVE1dbKhYe2DqfvHTlAa/rcIp4G8Q1Hlu7E1EcdE/hXj+163LHTAlvRL3BxlDNThBzeOoe/CQnJgIN1QGrp9f3zdwwk//KTcey74vOKlxTGO2AsIcLPUgcpQ6CUWn/aaDQxKqtFYuOst5abvqUR/zg19pRzsv4s4Pa8G0dOq/m/mC1i0+MWTaB25bVwDA5cAB/LDQ7qgHgSgWijR9mDfK1zBYQ3abPIlLHSHV/BsllCndEQAuOCRyCmFgs3vh2vXwG4s*"
+											},
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "X-Sabre-Group",
+												"value": "94YI",
+												"type": "text",
+												"disabled": true
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"journeys\": [\n    {\n      \"flights\": [\n        {\n            \"departureAirportCode\": \"MAN\",\n            \"departureDate\": \"2026-12-22\",\n            \"departureTime\": \"06:15\",\n            \"arrivalAirportCode\": \"KRK\",\n            \"arrivalDate\": \"2026-12-22\",\n            \"arrivalTime\": \"09:50\",\n            \"operatingAirlineCode\": \"FR\",\n            \"operatingFlightNumber\": 2148,\n            \"marketingAirlineCode\": \"FR\",\n            \"marketingFlightNumber\": 2148,\n            \"aircraftTypeCode\": \"7M8\",\n            \"durationInMinutes\": 155,\n          \"segmentDetails\": {\n            \"bookingClassCode\": \"Y\"\n          }\n        }\n      ]\n    }\n  ],\n  \"fare\": {\n    \"forcePassengerType\": false,\n    \"validateInterlineTicketingAgreement\": false\n  },\n  \"retailing\": {\n    \"returnAdditionalOffers\": {\n      \"numberOfAdditionalOffers\": 2\n    }\n  },\n  \"travelers\": [\n    {\n      \"passengerTypeCode\": \"ADT\",\n      \"givenName\": \"Jason\",\n      \"surname\": \"Bourne\"\n    }\n  ],\n  \"processingOptions\": {\n    \"pseudoCityCode\": \"{{pcc}}\"\n  }\n}"
+										},
+										"url": {
+											"raw": "{{rest_endpoint}}/v1/offers/flightCheck",
+											"host": [
+												"{{rest_endpoint}}"
+											],
+											"path": [
+												"v1",
+												"offers",
+												"flightCheck"
 											]
 										}
 									},
@@ -4544,6 +4905,98 @@
 												"v1",
 												"offers",
 												"flightShop"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Revalidate/Check (Optional)",
+							"item": [
+								{
+									"name": "RevalidateItin v5",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Authorization",
+												"value": "Basic {{secret}}",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+											"host": [
+												"{{rest_endpoint}}"
+											],
+											"path": [
+												"v5",
+												"shop",
+												"flights",
+												"revalidate"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "FlightCheck API",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											},
+											{
+												"key": "Authorization",
+												"value": "T1RLAQIDfP2XjEvFCae3AWqfeyjMgiJ3FfEHb2MTUiPV4rwTOBDfe73G4y8tZ49etST/19k8AADgEjidUL8OmE4UU9EXBTdUBkoLolZUla3Ou7CoSThMVE1dbKhYe2DqfvHTlAa/rcIp4G8Q1Hlu7E1EcdE/hXj+163LHTAlvRL3BxlDNThBzeOoe/CQnJgIN1QGrp9f3zdwwk//KTcey74vOKlxTGO2AsIcLPUgcpQ6CUWn/aaDQxKqtFYuOst5abvqUR/zg19pRzsv4s4Pa8G0dOq/m/mC1i0+MWTaB25bVwDA5cAB/LDQ7qgHgSgWijR9mDfK1zBYQ3abPIlLHSHV/BsllCndEQAuOCRyCmFgs3vh2vXwG4s*"
+											},
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "X-Sabre-Group",
+												"value": "94YI",
+												"type": "text",
+												"disabled": true
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"journeys\": [\n    {\n      \"flights\": [\n        {\n            \"departureAirportCode\": \"MAN\",\n            \"departureDate\": \"2026-12-22\",\n            \"departureTime\": \"06:15\",\n            \"arrivalAirportCode\": \"KRK\",\n            \"arrivalDate\": \"2026-12-22\",\n            \"arrivalTime\": \"09:50\",\n            \"operatingAirlineCode\": \"FR\",\n            \"operatingFlightNumber\": 2148,\n            \"marketingAirlineCode\": \"FR\",\n            \"marketingFlightNumber\": 2148,\n            \"aircraftTypeCode\": \"7M8\",\n            \"durationInMinutes\": 155,\n          \"segmentDetails\": {\n            \"bookingClassCode\": \"Y\"\n          }\n        }\n      ]\n    }\n  ],\n  \"fare\": {\n    \"forcePassengerType\": false,\n    \"validateInterlineTicketingAgreement\": false\n  },\n  \"retailing\": {\n    \"returnAdditionalOffers\": {\n      \"numberOfAdditionalOffers\": 2\n    }\n  },\n  \"travelers\": [\n    {\n      \"passengerTypeCode\": \"ADT\",\n      \"givenName\": \"Jason\",\n      \"surname\": \"Bourne\"\n    }\n  ],\n  \"processingOptions\": {\n    \"pseudoCityCode\": \"{{pcc}}\"\n  }\n}"
+										},
+										"url": {
+											"raw": "{{rest_endpoint}}/v1/offers/flightCheck",
+											"host": [
+												"{{rest_endpoint}}"
+											],
+											"path": [
+												"v1",
+												"offers",
+												"flightCheck"
 											]
 										}
 									},
@@ -5459,6 +5912,98 @@
 							]
 						},
 						{
+							"name": "Revalidate/Check (Optional)",
+							"item": [
+								{
+									"name": "RevalidateItin v5",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Authorization",
+												"value": "Basic {{secret}}",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n    \"OTA_AirLowFareSearchRQ\": {\r\n        \"POS\": {\r\n            \"Source\": [\r\n                {\r\n                    \"RequestorID\": {\r\n                        \"CompanyName\": {\r\n                            \"Code\": \"TN\"\r\n                        },\r\n                        \"Type\": \"1\",\r\n                        \"ID\": \"1\"\r\n                    },\r\n                    \"PseudoCityCode\": \"{{pcc}}\"\r\n                }\r\n            ]\r\n        },\r\n        \"OriginDestinationInformation\": [\r\n            {\r\n                \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                \"OriginLocation\": {\r\n                    \"LocationCode\": \"MAN\"\r\n                },\r\n                \"DestinationLocation\": {\r\n                    \"LocationCode\": \"KRK\"\r\n                },\r\n                \"TPA_Extensions\": {\r\n                    \"Flight\": [\r\n                        {\r\n                            \"OriginLocation\": {\r\n                                \"LocationCode\": \"MAN\"\r\n                            },\r\n                            \"DestinationLocation\": {\r\n                                \"LocationCode\": \"KRK\"\r\n                            },\r\n                            \"Airline\": {\r\n                                \"Operating\": \"FR\",\r\n                                \"Marketing\": \"FR\"\r\n                            },\r\n                            \"ClassOfService\": \"Y\",\r\n                            \"Number\": 2148,\r\n                            \"DepartureDateTime\": \"2026-12-22T06:15:00\",\r\n                            \"ArrivalDateTime\": \"2026-12-22T09:50:00\",\r\n                            \"Type\": \"A\"\r\n                        }\r\n                    ],\r\n                    \"SegmentType\": {\r\n                        \"Code\": \"O\"\r\n                    }\r\n                },\r\n                \"RPH\": \"1\"\r\n            }\r\n        ],\r\n        \"TravelPreferences\": {\r\n            \"TPA_Extensions\": {                \r\n                \"ValidatingCarrier\": {\r\n                    \"Code\": \"FR\"\r\n                },\r\n                \"VerificationItinCallLogic\": {\r\n                    \"Value\": \"L\"\r\n                }\r\n            }\r\n        },\r\n        \"TravelerInfoSummary\": {\r\n            \"SeatsRequested\": [\r\n                1\r\n            ],\r\n            \"AirTravelerAvail\": [\r\n                {\r\n                    \"PassengerTypeQuantity\": [\r\n                        {\r\n                            \"Code\": \"ADT\",\r\n                            \"Quantity\": 1\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"PriceRequestInformation\": {\r\n                \"TPA_Extensions\": {\r\n                    \"PublicFare\": {\r\n                        \"Ind\": true\r\n                    },\r\n                    \"PrivateFare\": {\r\n                        \"Ind\": false\r\n                    },\r\n                    \"BrandedFareIndicators\": {\r\n                        \"MultipleBrandedFares\": true,\r\n                        \"ReturnBrandAncillaries\": true\r\n                    }\r\n                }\r\n            }\r\n        },\r\n        \"TPA_Extensions\": {\r\n            \"IntelliSellTransaction\": {\r\n                \"RequestType\": {\r\n                    \"Name\": \"REVALIDATE\"\r\n                }\r\n            }\r\n        },\r\n        \"Version\": \"v5\"\r\n    }\r\n} ",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{rest_endpoint}}/v5/shop/flights/revalidate",
+											"host": [
+												"{{rest_endpoint}}"
+											],
+											"path": [
+												"v5",
+												"shop",
+												"flights",
+												"revalidate"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "FlightCheck API",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json"
+											},
+											{
+												"key": "Authorization",
+												"value": "T1RLAQIDfP2XjEvFCae3AWqfeyjMgiJ3FfEHb2MTUiPV4rwTOBDfe73G4y8tZ49etST/19k8AADgEjidUL8OmE4UU9EXBTdUBkoLolZUla3Ou7CoSThMVE1dbKhYe2DqfvHTlAa/rcIp4G8Q1Hlu7E1EcdE/hXj+163LHTAlvRL3BxlDNThBzeOoe/CQnJgIN1QGrp9f3zdwwk//KTcey74vOKlxTGO2AsIcLPUgcpQ6CUWn/aaDQxKqtFYuOst5abvqUR/zg19pRzsv4s4Pa8G0dOq/m/mC1i0+MWTaB25bVwDA5cAB/LDQ7qgHgSgWijR9mDfK1zBYQ3abPIlLHSHV/BsllCndEQAuOCRyCmFgs3vh2vXwG4s*"
+											},
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "X-Sabre-Group",
+												"value": "94YI",
+												"type": "text",
+												"disabled": true
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"journeys\": [\n    {\n      \"flights\": [\n        {\n            \"departureAirportCode\": \"MAN\",\n            \"departureDate\": \"2026-12-22\",\n            \"departureTime\": \"06:15\",\n            \"arrivalAirportCode\": \"KRK\",\n            \"arrivalDate\": \"2026-12-22\",\n            \"arrivalTime\": \"09:50\",\n            \"operatingAirlineCode\": \"FR\",\n            \"operatingFlightNumber\": 2148,\n            \"marketingAirlineCode\": \"FR\",\n            \"marketingFlightNumber\": 2148,\n            \"aircraftTypeCode\": \"7M8\",\n            \"durationInMinutes\": 155,\n          \"segmentDetails\": {\n            \"bookingClassCode\": \"Y\"\n          }\n        }\n      ]\n    }\n  ],\n  \"fare\": {\n    \"forcePassengerType\": false,\n    \"validateInterlineTicketingAgreement\": false\n  },\n  \"retailing\": {\n    \"returnAdditionalOffers\": {\n      \"numberOfAdditionalOffers\": 2\n    }\n  },\n  \"travelers\": [\n    {\n      \"passengerTypeCode\": \"ADT\",\n      \"givenName\": \"Jason\",\n      \"surname\": \"Bourne\"\n    }\n  ],\n  \"processingOptions\": {\n    \"pseudoCityCode\": \"{{pcc}}\"\n  }\n}"
+										},
+										"url": {
+											"raw": "{{rest_endpoint}}/v1/offers/flightCheck",
+											"host": [
+												"{{rest_endpoint}}"
+											],
+											"path": [
+												"v1",
+												"offers",
+												"flightCheck"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
 							"name": "Seat Map",
 							"item": [
 								{
@@ -5584,7 +6129,7 @@
 							]
 						},
 						{
-							"name": "5. Search Ancillary Copy",
+							"name": "Search Ancillary",
 							"item": [
 								{
 									"name": "GetAncillaryOffers _Payload",
